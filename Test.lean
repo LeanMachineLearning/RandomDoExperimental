@@ -7,4 +7,5 @@ public import Test.Instances
 public import Test.IsMarkov
 public import Test.Loops
 public import Test.Polymorphic
+public import Test.RandomSource
 public import Test.Sample
